@@ -12,7 +12,7 @@ from nats_archive_compactor.__main__ import BUCKET, _build_client
 
 from .support import Store
 
-RUSTFS_IMAGE = "rustfs/rustfs:1.0.3"
+RUSTFS_IMAGE = "rustfs/rustfs:1.0.7"
 ACCESS_KEY = "compactor-test-access"
 SECRET_KEY = "compactor-test-secret-key"
 
