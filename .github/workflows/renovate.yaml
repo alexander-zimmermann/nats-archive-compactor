@@ -30,7 +30,7 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-    uses: alexander-zimmermann/.github/.github/workflows/sidecar-renovate.yaml@d9cb0d8319eed8a8829d6963038d6e2280ff8101 # v1.2.0
+    uses: alexander-zimmermann/.github/.github/workflows/sidecar-renovate.yaml@9c59343d5c4356b7859f14d6cf20369255fd28af # v1.2.1
     with:
       dryRun: ${{ inputs.dryRun && 'full' || '' }}
       logLevel: ${{ inputs.logLevel || 'debug' }}
