@@ -7,5 +7,5 @@ on:
 
 jobs:
   release:
-    uses: alexander-zimmermann/.github/.github/workflows/sidecar-python-auto-release.yaml@9c59343d5c4356b7859f14d6cf20369255fd28af # v1.2.1
+    uses: alexander-zimmermann/.github/.github/workflows/sidecar-python-auto-release.yaml@c2b4593089824e4088847868c2e8289591adacea # v1.2.2
     secrets: inherit
