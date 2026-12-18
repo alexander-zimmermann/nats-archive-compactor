@@ -7,7 +7,7 @@ on:
     paths:
       - .renovaterc.json5
   schedule:
-    - cron: '0 * * * *' # Every hour
+    - cron: '17 * * * *' # Every hour, off the top of the hour where GitHub drops scheduled runs
   issues:
     types:
       - edited
