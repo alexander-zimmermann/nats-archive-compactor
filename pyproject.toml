@@ -16,7 +16,7 @@ classifiers = [
     "Topic :: System :: Archiving",
 ]
 dependencies = [
-    "boto3>=1.45.5",
+    "boto3>=1.45.6",
     "pyarrow>=26.0.1",
     "structlog>=26.1.0",
 ]
