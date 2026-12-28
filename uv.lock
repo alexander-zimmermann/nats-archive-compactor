@@ -369,7 +369,7 @@ requires-dist = [
     { name = "boto3-stubs", extras = ["s3"], marker = "extra == 'dev'", specifier = ">=1.45.8" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=2.5.0" },
     { name = "pre-commit", marker = "extra == 'dev'", specifier = ">=4.7.0" },
-    { name = "pyarrow", specifier = ">=26.0.1" },
+    { name = "pyarrow", specifier = ">=27.0.0" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=9.2.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.17.8" },
     { name = "structlog", specifier = ">=26.1.0" },
